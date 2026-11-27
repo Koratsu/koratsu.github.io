@@ -1,0 +1,5 @@
+:HL["/_next/static/css/7fe7ab4e2da6e5cc.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"paper-vale","s":[]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":"works","h":131168,"c":"$Q2"}]]
+0:{"b":"wO57X2MT1B0MuAVzRmUpd","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
